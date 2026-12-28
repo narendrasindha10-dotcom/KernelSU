@@ -168,7 +168,7 @@ jobs:
           fi
 
       - name: Write PR key
-        • if: github.event_name == 'push'
+        if: github.event_name == 'push'
         env:
           PR_KEYSTORE: ${{ needs.generate-key.outputs.keystore }}
           PR_KEYSTORE_PASSWORD: ${{ needs.generate-key.outputs.keystore_password }}
