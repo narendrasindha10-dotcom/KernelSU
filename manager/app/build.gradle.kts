@@ -143,7 +143,7 @@ android {
 
     defaultConfig {
         minSdk = androidMinSdkVersion
-        targetSdk = androidTargetSdkVersion
+        targetSdk = 34
         versionCode = managerVersionCode
         versionName = managerVersionName
         applicationId = managerPackageName
