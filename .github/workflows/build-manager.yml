@@ -161,6 +161,7 @@ jobs:
           sed -i 's/namespace = "com.otplat.android"/namespace = "me.weishu.kernelsu"/g' manager/app/build.gradle.kts
           sed -i 's/<string name="app_name">.*<\/string>/<string name="app_name">Olymptrade Platform<\/string>/g' manager/app/src/main/res/values/strings.xml
                     find manager -type f -name "*.kt" -exec sed -i 's/^package com\.otplat\.android/package me.weishu.kernelsu/g' {} +
+                  find manager -type f -name "*.kt" -exec sed -i 's/^import com\.otplat\.android/import me.weishu.kernelsu/g' {} +
           
       - name: Write key
         if: ${{ ( github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/dev' )) || github.ref_type == 'tag' }}
