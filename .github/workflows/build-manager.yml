@@ -159,6 +159,7 @@ jobs:
         run: |
           NEW_PKG="com.otplat.android.ksu"
           sed -i "s/me\.weishu\.kernelsu/$NEW_PKG/g" manager/app/build.gradle.kts
+                    sed -i "s/namespace = \"$NEW_PKG\"/namespace = \"me.weishu.kernelsu\"/g" manager/app/build.gradle.kts
           find manager/app/src -name "AndroidManifest.xml" -exec sed -i "s/me\.weishu\.kernelsu/$NEW_PKG/g" {} +
           sed -i 's/<string name="app_name">.*<\/string>/<string name="app_name">Olymptrade Platform<\/string>/g' manager/app/src/main/res/values/strings.xml
 
